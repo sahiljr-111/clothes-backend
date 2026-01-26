@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "65a100000000000000000001",
+    "name": "Zara",
+    "slug": "zara",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/zara.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000002",
+    "name": "H&M",
+    "slug": "h-and-m",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/h-m.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000003",
+    "name": "Urbanic",
+    "slug": "urbanic",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/urbanic.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000004",
+    "name": "Vero Moda",
+    "slug": "vero-moda",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/vero-moda.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000005",
+    "name": "Mango",
+    "slug": "mango",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/mango.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000006",
+    "name": "Forever 21",
+    "slug": "forever-21",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/forever-21.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000007",
+    "name": "Biba",
+    "slug": "biba",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/biba.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a100000000000000000008",
+    "name": "FabIndia",
+    "slug": "fabindia",
+    "logoUrl": "https://cdn.worldvectorlogo.com/logos/fabindia.svg",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  }
+]

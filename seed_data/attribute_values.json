@@ -1,0 +1,136 @@
+[
+  {
+    "_id": "65a400000000000000000000",
+    "attributeId": "65a300000000000000000001",
+    "value": "Black",
+    "meta": "#000000",
+    "isActive": true,
+    "displayOrder": 0,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000001",
+    "attributeId": "65a300000000000000000001",
+    "value": "White",
+    "meta": "#FFFFFF",
+    "isActive": true,
+    "displayOrder": 1,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000002",
+    "attributeId": "65a300000000000000000001",
+    "value": "Red",
+    "meta": "#FF0000",
+    "isActive": true,
+    "displayOrder": 2,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000003",
+    "attributeId": "65a300000000000000000001",
+    "value": "Blue",
+    "meta": "#0000FF",
+    "isActive": true,
+    "displayOrder": 3,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000004",
+    "attributeId": "65a300000000000000000001",
+    "value": "Green",
+    "meta": "#008000",
+    "isActive": true,
+    "displayOrder": 4,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000005",
+    "attributeId": "65a300000000000000000001",
+    "value": "Yellow",
+    "meta": "#FFFF00",
+    "isActive": true,
+    "displayOrder": 5,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000006",
+    "attributeId": "65a300000000000000000001",
+    "value": "Pink",
+    "meta": "#FFC0CB",
+    "isActive": true,
+    "displayOrder": 6,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a400000000000000000007",
+    "attributeId": "65a300000000000000000001",
+    "value": "Beige",
+    "meta": "#F5F5DC",
+    "isActive": true,
+    "displayOrder": 7,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000000",
+    "attributeId": "65a300000000000000000002",
+    "value": "XS",
+    "isActive": true,
+    "displayOrder": 0,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000001",
+    "attributeId": "65a300000000000000000002",
+    "value": "S",
+    "isActive": true,
+    "displayOrder": 1,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000002",
+    "attributeId": "65a300000000000000000002",
+    "value": "M",
+    "isActive": true,
+    "displayOrder": 2,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000003",
+    "attributeId": "65a300000000000000000002",
+    "value": "L",
+    "isActive": true,
+    "displayOrder": 3,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000004",
+    "attributeId": "65a300000000000000000002",
+    "value": "XL",
+    "isActive": true,
+    "displayOrder": 4,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a500000000000000000005",
+    "attributeId": "65a300000000000000000002",
+    "value": "XXL",
+    "isActive": true,
+    "displayOrder": 5,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  }
+]

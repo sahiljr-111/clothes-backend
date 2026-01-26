@@ -119,12 +119,18 @@ exports.getAllProducts = async (req, res, next) => {
         // Pagination
         const skip = (page - 1) * limit;
 
+        // Sorting
+        let sortOption = { createdAt: -1 };
+        if (req.query.sort === 'price_asc') sortOption = { baseSellingPrice: 1 };
+        if (req.query.sort === 'price_desc') sortOption = { baseSellingPrice: -1 };
+        if (req.query.sort === 'name_asc') sortOption = { name: 1 };
+
         const products = await Product.find(filter)
             .populate('brandId', 'name slug')
             .populate('categoryId', 'name slug')
             .skip(skip)
             .limit(Number(limit))
-            .sort({ createdAt: -1 });
+            .sort(sortOption);
 
         const total = await Product.countDocuments(filter);
 
@@ -135,6 +141,41 @@ exports.getAllProducts = async (req, res, next) => {
             page: Number(page),
             pages: Math.ceil(total / limit),
             data: products
+        });
+    } catch (error) {
+        next(error);
+    }
+};
+
+// @desc    Get product by SLUG with variants
+// @route   GET /api/products/slug/:slug
+// @access  Public
+exports.getProductBySlug = async (req, res, next) => {
+    try {
+        const product = await Product.findOne({ slug: req.params.slug, status: 'active' })
+            .populate('brandId', 'name slug logoUrl')
+            .populate('categoryId', 'name slug')
+            .populate('subcategoryId', 'name slug');
+
+        if (!product) {
+            return res.status(404).json({
+                success: false,
+                message: 'Product not found'
+            });
+        }
+
+        // Get variants
+        const variants = await ProductVariant.find({
+            productId: product._id,
+            isActive: true
+        });
+
+        res.json({
+            success: true,
+            data: {
+                ...product.toObject(),
+                variants
+            }
         });
     } catch (error) {
         next(error);

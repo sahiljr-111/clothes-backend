@@ -1,0 +1,222 @@
+[
+  {
+    "_id": "65a200000000000000000001",
+    "name": "Western Wear",
+    "slug": "western-wear",
+    "level": 0,
+    "path": "/western-wear",
+    "parentId": null,
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2000000000000000000",
+    "name": "Dresses",
+    "slug": "dresses",
+    "level": 1,
+    "path": "/western-wear/dresses",
+    "parentId": "65a200000000000000000001",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2000000000000000001",
+    "name": "Tops",
+    "slug": "tops",
+    "level": 1,
+    "path": "/western-wear/tops",
+    "parentId": "65a200000000000000000001",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2000000000000000002",
+    "name": "Jeans",
+    "slug": "jeans",
+    "level": 1,
+    "path": "/western-wear/jeans",
+    "parentId": "65a200000000000000000001",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2000000000000000003",
+    "name": "Jackets",
+    "slug": "jackets",
+    "level": 1,
+    "path": "/western-wear/jackets",
+    "parentId": "65a200000000000000000001",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2000000000000000004",
+    "name": "Skirts",
+    "slug": "skirts",
+    "level": 1,
+    "path": "/western-wear/skirts",
+    "parentId": "65a200000000000000000001",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a200000000000000000002",
+    "name": "Ethnic Wear",
+    "slug": "ethnic-wear",
+    "level": 0,
+    "path": "/ethnic-wear",
+    "parentId": null,
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2100000000000000000",
+    "name": "Kurtas",
+    "slug": "kurtas",
+    "level": 1,
+    "path": "/ethnic-wear/kurtas",
+    "parentId": "65a200000000000000000002",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2100000000000000001",
+    "name": "Sarees",
+    "slug": "sarees",
+    "level": 1,
+    "path": "/ethnic-wear/sarees",
+    "parentId": "65a200000000000000000002",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2100000000000000002",
+    "name": "Lehengas",
+    "slug": "lehengas",
+    "level": 1,
+    "path": "/ethnic-wear/lehengas",
+    "parentId": "65a200000000000000000002",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2100000000000000003",
+    "name": "Ethnic Sets",
+    "slug": "ethnic-sets",
+    "level": 1,
+    "path": "/ethnic-wear/ethnic-sets",
+    "parentId": "65a200000000000000000002",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a200000000000000000003",
+    "name": "Footwear",
+    "slug": "footwear",
+    "level": 0,
+    "path": "/footwear",
+    "parentId": null,
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2200000000000000000",
+    "name": "Heels",
+    "slug": "heels",
+    "level": 1,
+    "path": "/footwear/heels",
+    "parentId": "65a200000000000000000003",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2200000000000000001",
+    "name": "Sneakers",
+    "slug": "sneakers",
+    "level": 1,
+    "path": "/footwear/sneakers",
+    "parentId": "65a200000000000000000003",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2200000000000000002",
+    "name": "Flats",
+    "slug": "flats",
+    "level": 1,
+    "path": "/footwear/flats",
+    "parentId": "65a200000000000000000003",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2200000000000000003",
+    "name": "Boots",
+    "slug": "boots",
+    "level": 1,
+    "path": "/footwear/boots",
+    "parentId": "65a200000000000000000003",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a200000000000000000004",
+    "name": "Accessories",
+    "slug": "accessories",
+    "level": 0,
+    "path": "/accessories",
+    "parentId": null,
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2300000000000000000",
+    "name": "Bags",
+    "slug": "bags",
+    "level": 1,
+    "path": "/accessories/bags",
+    "parentId": "65a200000000000000000004",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2300000000000000001",
+    "name": "Jewelry",
+    "slug": "jewelry",
+    "level": 1,
+    "path": "/accessories/jewelry",
+    "parentId": "65a200000000000000000004",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a2300000000000000002",
+    "name": "Scarves",
+    "slug": "scarves",
+    "level": 1,
+    "path": "/accessories/scarves",
+    "parentId": "65a200000000000000000004",
+    "isActive": true,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  }
+]

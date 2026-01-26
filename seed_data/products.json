@@ -1,0 +1,3362 @@
+[
+  {
+    "_id": "828620d6b85299edf04c252e",
+    "name": "Elegant Polyester Jeans",
+    "slug": "elegant-polyester-jeans-0",
+    "shortDescription": "Beautiful elegant polyester jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Polyester Jeans. Crafted from premium polyester, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 6436,
+    "baseSellingPrice": 5341,
+    "baseDiscount": 17,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/597/800/1000",
+        "altText": "Elegant Polyester Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/374/800/1000",
+        "altText": "Elegant Polyester Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "daf9cb8fe421cb108911f4b1",
+    "name": "Floral Silk Dresses",
+    "slug": "floral-silk-dresses-1",
+    "shortDescription": "Beautiful floral silk dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Silk Dresses. Crafted from premium silk, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 4885,
+    "baseSellingPrice": 2931,
+    "baseDiscount": 40,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/276/800/1000",
+        "altText": "Floral Silk Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/569/800/1000",
+        "altText": "Floral Silk Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "82f84123e25826bda8f834ae",
+    "name": "Winter Polyester Scarves",
+    "slug": "winter-polyester-scarves-2",
+    "shortDescription": "Beautiful winter polyester scarves perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Polyester Scarves. Crafted from premium polyester, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000002",
+    "styleType": "western",
+    "baseMrp": 4257,
+    "baseSellingPrice": 2043,
+    "baseDiscount": 52,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/747/800/1000",
+        "altText": "Winter Polyester Scarves",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/816/800/1000",
+        "altText": "Winter Polyester Scarves Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "35d7f43531a5cb1d2193aa99",
+    "name": "Striped Cotton Dresses",
+    "slug": "striped-cotton-dresses-3",
+    "shortDescription": "Beautiful striped cotton dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Cotton Dresses. Crafted from premium cotton, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 6696,
+    "baseSellingPrice": 5624,
+    "baseDiscount": 16,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/519/800/1000",
+        "altText": "Striped Cotton Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/388/800/1000",
+        "altText": "Striped Cotton Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "0ee13a0beae0eb016bf64144",
+    "name": "Elegant Velvet Dresses",
+    "slug": "elegant-velvet-dresses-4",
+    "shortDescription": "Beautiful elegant velvet dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Velvet Dresses. Crafted from premium velvet, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 2537,
+    "baseSellingPrice": 1978,
+    "baseDiscount": 22,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/858/800/1000",
+        "altText": "Elegant Velvet Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/550/800/1000",
+        "altText": "Elegant Velvet Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "c7e48150bd8664968292726c",
+    "name": "Summer Linen Jackets",
+    "slug": "summer-linen-jackets-5",
+    "shortDescription": "Beautiful summer linen jackets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Linen Jackets. Crafted from premium linen, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000003",
+    "styleType": "western",
+    "baseMrp": 1966,
+    "baseSellingPrice": 1435,
+    "baseDiscount": 27,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/667/800/1000",
+        "altText": "Summer Linen Jackets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/777/800/1000",
+        "altText": "Summer Linen Jackets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "19686fac021114c3a75c6be4",
+    "name": "Summer Velvet Lehengas",
+    "slug": "summer-velvet-lehengas-6",
+    "shortDescription": "Beautiful summer velvet lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Velvet Lehengas. Crafted from premium velvet, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 3561,
+    "baseSellingPrice": 2884,
+    "baseDiscount": 19,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/195/800/1000",
+        "altText": "Summer Velvet Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/539/800/1000",
+        "altText": "Summer Velvet Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8b098ad9dd3f9dedbd87c1d2",
+    "name": "Casual Polyester Ethnic Sets",
+    "slug": "casual-polyester-ethnic-sets-7",
+    "shortDescription": "Beautiful casual polyester ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Casual Polyester Ethnic Sets. Crafted from premium polyester, it offers both style and comfort. Featuring a casual design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 3812,
+    "baseSellingPrice": 2058,
+    "baseDiscount": 46,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/695/800/1000",
+        "altText": "Casual Polyester Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/116/800/1000",
+        "altText": "Casual Polyester Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "f700b9ff7c375f00ba385eb0",
+    "name": "Winter Cotton Heels",
+    "slug": "winter-cotton-heels-8",
+    "shortDescription": "Beautiful winter cotton heels perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Cotton Heels. Crafted from premium cotton, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000000",
+    "styleType": "western",
+    "baseMrp": 5483,
+    "baseSellingPrice": 3399,
+    "baseDiscount": 38,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/42/800/1000",
+        "altText": "Winter Cotton Heels",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/326/800/1000",
+        "altText": "Winter Cotton Heels Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8ceb9c471f7793ddbd4fcd66",
+    "name": "Striped Velvet Sarees",
+    "slug": "striped-velvet-sarees-9",
+    "shortDescription": "Beautiful striped velvet sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Velvet Sarees. Crafted from premium velvet, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 4122,
+    "baseSellingPrice": 2638,
+    "baseDiscount": 36,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/246/800/1000",
+        "altText": "Striped Velvet Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/94/800/1000",
+        "altText": "Striped Velvet Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "bb44be675e950e842807acd0",
+    "name": "Summer Silk Bags",
+    "slug": "summer-silk-bags-10",
+    "shortDescription": "Beautiful summer silk bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Silk Bags. Crafted from premium silk, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 3201,
+    "baseSellingPrice": 1728,
+    "baseDiscount": 46,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/913/800/1000",
+        "altText": "Summer Silk Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/37/800/1000",
+        "altText": "Summer Silk Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8bbb3dc0aa5478052fd61612",
+    "name": "Party Cotton Lehengas",
+    "slug": "party-cotton-lehengas-11",
+    "shortDescription": "Beautiful party cotton lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Party Cotton Lehengas. Crafted from premium cotton, it offers both style and comfort. Featuring a party design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 1684,
+    "baseSellingPrice": 1246,
+    "baseDiscount": 26,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/676/800/1000",
+        "altText": "Party Cotton Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/259/800/1000",
+        "altText": "Party Cotton Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "1c02bb9338ee98bfde67b790",
+    "name": "Oversized Silk Jeans",
+    "slug": "oversized-silk-jeans-12",
+    "shortDescription": "Beautiful oversized silk jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Silk Jeans. Crafted from premium silk, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 2284,
+    "baseSellingPrice": 1324,
+    "baseDiscount": 42,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/912/800/1000",
+        "altText": "Oversized Silk Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/462/800/1000",
+        "altText": "Oversized Silk Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "b1973bd9e6b6292f78f062ca",
+    "name": "Striped Polyester Dresses",
+    "slug": "striped-polyester-dresses-13",
+    "shortDescription": "Beautiful striped polyester dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Polyester Dresses. Crafted from premium polyester, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 2840,
+    "baseSellingPrice": 1704,
+    "baseDiscount": 40,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/268/800/1000",
+        "altText": "Striped Polyester Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/26/800/1000",
+        "altText": "Striped Polyester Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "84e48d7122f38248c3ed6ddd",
+    "name": "Summer Linen Jewelry",
+    "slug": "summer-linen-jewelry-14",
+    "shortDescription": "Beautiful summer linen jewelry perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Linen Jewelry. Crafted from premium linen, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000001",
+    "styleType": "western",
+    "baseMrp": 7632,
+    "baseSellingPrice": 4884,
+    "baseDiscount": 36,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/88/800/1000",
+        "altText": "Summer Linen Jewelry",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/535/800/1000",
+        "altText": "Summer Linen Jewelry Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "37fc4a0cd4dd1b9f0ca00b41",
+    "name": "Floral Velvet Kurtas",
+    "slug": "floral-velvet-kurtas-15",
+    "shortDescription": "Beautiful floral velvet kurtas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Velvet Kurtas. Crafted from premium velvet, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000000",
+    "styleType": "indian",
+    "baseMrp": 5871,
+    "baseSellingPrice": 4755,
+    "baseDiscount": 19,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/842/800/1000",
+        "altText": "Floral Velvet Kurtas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/420/800/1000",
+        "altText": "Floral Velvet Kurtas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "0d2ae489e729c0513b28ca77",
+    "name": "Striped Cotton Lehengas",
+    "slug": "striped-cotton-lehengas-16",
+    "shortDescription": "Beautiful striped cotton lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Cotton Lehengas. Crafted from premium cotton, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 5497,
+    "baseSellingPrice": 4507,
+    "baseDiscount": 18,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/962/800/1000",
+        "altText": "Striped Cotton Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/263/800/1000",
+        "altText": "Striped Cotton Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "4ecde6b4b1b1d2413e4096a7",
+    "name": "Oversized Polyester Scarves",
+    "slug": "oversized-polyester-scarves-17",
+    "shortDescription": "Beautiful oversized polyester scarves perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Polyester Scarves. Crafted from premium polyester, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000002",
+    "styleType": "western",
+    "baseMrp": 4858,
+    "baseSellingPrice": 3643,
+    "baseDiscount": 25,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/225/800/1000",
+        "altText": "Oversized Polyester Scarves",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/905/800/1000",
+        "altText": "Oversized Polyester Scarves Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "9263a52896298e0d124b2a13",
+    "name": "Striped Linen Sarees",
+    "slug": "striped-linen-sarees-18",
+    "shortDescription": "Beautiful striped linen sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Linen Sarees. Crafted from premium linen, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 5679,
+    "baseSellingPrice": 2555,
+    "baseDiscount": 55,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/798/800/1000",
+        "altText": "Striped Linen Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/961/800/1000",
+        "altText": "Striped Linen Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "eab1781d17416a0f39cb74e8",
+    "name": "Summer Denim Bags",
+    "slug": "summer-denim-bags-19",
+    "shortDescription": "Beautiful summer denim bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Denim Bags. Crafted from premium denim, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 5136,
+    "baseSellingPrice": 2722,
+    "baseDiscount": 47,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/210/800/1000",
+        "altText": "Summer Denim Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/294/800/1000",
+        "altText": "Summer Denim Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "937328ae24a595ca45d82fe6",
+    "name": "Floral Polyester Flats",
+    "slug": "floral-polyester-flats-20",
+    "shortDescription": "Beautiful floral polyester flats perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Polyester Flats. Crafted from premium polyester, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000002",
+    "styleType": "western",
+    "baseMrp": 1653,
+    "baseSellingPrice": 760,
+    "baseDiscount": 54,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/788/800/1000",
+        "altText": "Floral Polyester Flats",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/750/800/1000",
+        "altText": "Floral Polyester Flats Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "b779fc5c8c3cd74c447604c5",
+    "name": "Office Silk Lehengas",
+    "slug": "office-silk-lehengas-21",
+    "shortDescription": "Beautiful office silk lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Silk Lehengas. Crafted from premium silk, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 3894,
+    "baseSellingPrice": 2959,
+    "baseDiscount": 24,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/876/800/1000",
+        "altText": "Office Silk Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/515/800/1000",
+        "altText": "Office Silk Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "ab3da86e99542519d8053e6f",
+    "name": "Winter Linen Bags",
+    "slug": "winter-linen-bags-22",
+    "shortDescription": "Beautiful winter linen bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Linen Bags. Crafted from premium linen, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 6470,
+    "baseSellingPrice": 4334,
+    "baseDiscount": 33,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/346/800/1000",
+        "altText": "Winter Linen Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/525/800/1000",
+        "altText": "Winter Linen Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "3b6f719b695d2d5d7123fdb9",
+    "name": "Winter Linen Heels",
+    "slug": "winter-linen-heels-23",
+    "shortDescription": "Beautiful winter linen heels perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Linen Heels. Crafted from premium linen, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000000",
+    "styleType": "western",
+    "baseMrp": 4842,
+    "baseSellingPrice": 4260,
+    "baseDiscount": 12,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/664/800/1000",
+        "altText": "Winter Linen Heels",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/436/800/1000",
+        "altText": "Winter Linen Heels Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "9f65932f77007b631c6eb633",
+    "name": "Winter Velvet Bags",
+    "slug": "winter-velvet-bags-24",
+    "shortDescription": "Beautiful winter velvet bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Velvet Bags. Crafted from premium velvet, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 6019,
+    "baseSellingPrice": 3611,
+    "baseDiscount": 40,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/583/800/1000",
+        "altText": "Winter Velvet Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/341/800/1000",
+        "altText": "Winter Velvet Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "e0df3a61f329d3946dd6beab",
+    "name": "Office Polyester Sneakers",
+    "slug": "office-polyester-sneakers-25",
+    "shortDescription": "Beautiful office polyester sneakers perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Polyester Sneakers. Crafted from premium polyester, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000001",
+    "styleType": "western",
+    "baseMrp": 4235,
+    "baseSellingPrice": 2329,
+    "baseDiscount": 45,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/440/800/1000",
+        "altText": "Office Polyester Sneakers",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/165/800/1000",
+        "altText": "Office Polyester Sneakers Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "238fecfa6c27aa8be104ba44",
+    "name": "Floral Linen Skirts",
+    "slug": "floral-linen-skirts-26",
+    "shortDescription": "Beautiful floral linen skirts perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Linen Skirts. Crafted from premium linen, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000004",
+    "styleType": "western",
+    "baseMrp": 4859,
+    "baseSellingPrice": 3012,
+    "baseDiscount": 38,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/942/800/1000",
+        "altText": "Floral Linen Skirts",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/624/800/1000",
+        "altText": "Floral Linen Skirts Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fb04c612c574abe4b272e0b5",
+    "name": "Winter Velvet Skirts",
+    "slug": "winter-velvet-skirts-27",
+    "shortDescription": "Beautiful winter velvet skirts perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Velvet Skirts. Crafted from premium velvet, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000004",
+    "styleType": "western",
+    "baseMrp": 7842,
+    "baseSellingPrice": 6665,
+    "baseDiscount": 15,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/159/800/1000",
+        "altText": "Winter Velvet Skirts",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/477/800/1000",
+        "altText": "Winter Velvet Skirts Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "254e915276ddee0bed724ace",
+    "name": "Oversized Polyester Dresses",
+    "slug": "oversized-polyester-dresses-28",
+    "shortDescription": "Beautiful oversized polyester dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Polyester Dresses. Crafted from premium polyester, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 2428,
+    "baseSellingPrice": 971,
+    "baseDiscount": 60,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/906/800/1000",
+        "altText": "Oversized Polyester Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/542/800/1000",
+        "altText": "Oversized Polyester Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "777bae3b3b0a06685c07946e",
+    "name": "Summer Velvet Jewelry",
+    "slug": "summer-velvet-jewelry-29",
+    "shortDescription": "Beautiful summer velvet jewelry perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Velvet Jewelry. Crafted from premium velvet, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000001",
+    "styleType": "western",
+    "baseMrp": 5117,
+    "baseSellingPrice": 2507,
+    "baseDiscount": 51,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/592/800/1000",
+        "altText": "Summer Velvet Jewelry",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/399/800/1000",
+        "altText": "Summer Velvet Jewelry Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "13043bb0309478027f560af6",
+    "name": "Striped Velvet Tops",
+    "slug": "striped-velvet-tops-30",
+    "shortDescription": "Beautiful striped velvet tops perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Velvet Tops. Crafted from premium velvet, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000001",
+    "styleType": "western",
+    "baseMrp": 3643,
+    "baseSellingPrice": 1457,
+    "baseDiscount": 60,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/772/800/1000",
+        "altText": "Striped Velvet Tops",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/475/800/1000",
+        "altText": "Striped Velvet Tops Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "c39371a90085217e82b42583",
+    "name": "Office Velvet Bags",
+    "slug": "office-velvet-bags-31",
+    "shortDescription": "Beautiful office velvet bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Velvet Bags. Crafted from premium velvet, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 2785,
+    "baseSellingPrice": 1754,
+    "baseDiscount": 37,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/898/800/1000",
+        "altText": "Office Velvet Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/604/800/1000",
+        "altText": "Office Velvet Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fbc217ccb9e44391608e62b9",
+    "name": "Slim Fit Velvet Boots",
+    "slug": "slim-fit-velvet-boots-32",
+    "shortDescription": "Beautiful slim fit velvet boots perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Slim Fit Velvet Boots. Crafted from premium velvet, it offers both style and comfort. Featuring a slim fit design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000003",
+    "styleType": "western",
+    "baseMrp": 5073,
+    "baseSellingPrice": 3754,
+    "baseDiscount": 26,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/109/800/1000",
+        "altText": "Slim Fit Velvet Boots",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/68/800/1000",
+        "altText": "Slim Fit Velvet Boots Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "849bd80add8adcbd715455b9",
+    "name": "Striped Denim Ethnic Sets",
+    "slug": "striped-denim-ethnic-sets-33",
+    "shortDescription": "Beautiful striped denim ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Denim Ethnic Sets. Crafted from premium denim, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 4689,
+    "baseSellingPrice": 4032,
+    "baseDiscount": 14,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/997/800/1000",
+        "altText": "Striped Denim Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/340/800/1000",
+        "altText": "Striped Denim Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "ae80284f2b127472514690ea",
+    "name": "Casual Silk Dresses",
+    "slug": "casual-silk-dresses-34",
+    "shortDescription": "Beautiful casual silk dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Casual Silk Dresses. Crafted from premium silk, it offers both style and comfort. Featuring a casual design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 2864,
+    "baseSellingPrice": 2377,
+    "baseDiscount": 17,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/348/800/1000",
+        "altText": "Casual Silk Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/449/800/1000",
+        "altText": "Casual Silk Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "a09e7e79a08323c482a7f72b",
+    "name": "Winter Linen Jackets",
+    "slug": "winter-linen-jackets-35",
+    "shortDescription": "Beautiful winter linen jackets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Linen Jackets. Crafted from premium linen, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000003",
+    "styleType": "western",
+    "baseMrp": 4843,
+    "baseSellingPrice": 2518,
+    "baseDiscount": 48,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/560/800/1000",
+        "altText": "Winter Linen Jackets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/853/800/1000",
+        "altText": "Winter Linen Jackets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "518c1e9a01339cc869256d54",
+    "name": "Office Cotton Lehengas",
+    "slug": "office-cotton-lehengas-36",
+    "shortDescription": "Beautiful office cotton lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Cotton Lehengas. Crafted from premium cotton, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 3898,
+    "baseSellingPrice": 1832,
+    "baseDiscount": 53,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/603/800/1000",
+        "altText": "Office Cotton Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/971/800/1000",
+        "altText": "Office Cotton Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "e19aba1bfc68fc6346e780ff",
+    "name": "Party Velvet Sarees",
+    "slug": "party-velvet-sarees-37",
+    "shortDescription": "Beautiful party velvet sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Party Velvet Sarees. Crafted from premium velvet, it offers both style and comfort. Featuring a party design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 7968,
+    "baseSellingPrice": 3665,
+    "baseDiscount": 54,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/3/800/1000",
+        "altText": "Party Velvet Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/318/800/1000",
+        "altText": "Party Velvet Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "7f023afd02cacaae5a1363b0",
+    "name": "Elegant Cotton Jeans",
+    "slug": "elegant-cotton-jeans-38",
+    "shortDescription": "Beautiful elegant cotton jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Cotton Jeans. Crafted from premium cotton, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 3948,
+    "baseSellingPrice": 2408,
+    "baseDiscount": 39,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/731/800/1000",
+        "altText": "Elegant Cotton Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/544/800/1000",
+        "altText": "Elegant Cotton Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8c7468f54efb09332f54b84a",
+    "name": "Oversized Velvet Boots",
+    "slug": "oversized-velvet-boots-39",
+    "shortDescription": "Beautiful oversized velvet boots perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Velvet Boots. Crafted from premium velvet, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000003",
+    "styleType": "western",
+    "baseMrp": 5769,
+    "baseSellingPrice": 3519,
+    "baseDiscount": 39,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/380/800/1000",
+        "altText": "Oversized Velvet Boots",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/952/800/1000",
+        "altText": "Oversized Velvet Boots Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "7fc346a22104d1f8473c5541",
+    "name": "Striped Denim Lehengas",
+    "slug": "striped-denim-lehengas-40",
+    "shortDescription": "Beautiful striped denim lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Denim Lehengas. Crafted from premium denim, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 2043,
+    "baseSellingPrice": 1021,
+    "baseDiscount": 50,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/106/800/1000",
+        "altText": "Striped Denim Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/772/800/1000",
+        "altText": "Striped Denim Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "c72b3661be0e8143e96dd3d8",
+    "name": "Floral Linen Jewelry",
+    "slug": "floral-linen-jewelry-41",
+    "shortDescription": "Beautiful floral linen jewelry perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Linen Jewelry. Crafted from premium linen, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000001",
+    "styleType": "western",
+    "baseMrp": 6339,
+    "baseSellingPrice": 5578,
+    "baseDiscount": 12,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/306/800/1000",
+        "altText": "Floral Linen Jewelry",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/825/800/1000",
+        "altText": "Floral Linen Jewelry Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "b0578412b78207746e6fad5b",
+    "name": "Striped Velvet Bags",
+    "slug": "striped-velvet-bags-42",
+    "shortDescription": "Beautiful striped velvet bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Velvet Bags. Crafted from premium velvet, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 2633,
+    "baseSellingPrice": 1869,
+    "baseDiscount": 29,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/238/800/1000",
+        "altText": "Striped Velvet Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/481/800/1000",
+        "altText": "Striped Velvet Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "08b49601744e4e52708f8345",
+    "name": "Striped Denim Flats",
+    "slug": "striped-denim-flats-43",
+    "shortDescription": "Beautiful striped denim flats perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Denim Flats. Crafted from premium denim, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000002",
+    "styleType": "western",
+    "baseMrp": 6492,
+    "baseSellingPrice": 4609,
+    "baseDiscount": 29,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/881/800/1000",
+        "altText": "Striped Denim Flats",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/578/800/1000",
+        "altText": "Striped Denim Flats Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "7328747eaa5406284cfd00a6",
+    "name": "Elegant Velvet Dresses",
+    "slug": "elegant-velvet-dresses-44",
+    "shortDescription": "Beautiful elegant velvet dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Velvet Dresses. Crafted from premium velvet, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 5638,
+    "baseSellingPrice": 3777,
+    "baseDiscount": 33,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/748/800/1000",
+        "altText": "Elegant Velvet Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/92/800/1000",
+        "altText": "Elegant Velvet Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fa419d167dab74eab2f8f245",
+    "name": "Office Cotton Skirts",
+    "slug": "office-cotton-skirts-45",
+    "shortDescription": "Beautiful office cotton skirts perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Cotton Skirts. Crafted from premium cotton, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000004",
+    "styleType": "western",
+    "baseMrp": 7072,
+    "baseSellingPrice": 5657,
+    "baseDiscount": 20,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/293/800/1000",
+        "altText": "Office Cotton Skirts",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/282/800/1000",
+        "altText": "Office Cotton Skirts Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "1536ed872cb8f5f7dffcd8bb",
+    "name": "Striped Silk Heels",
+    "slug": "striped-silk-heels-46",
+    "shortDescription": "Beautiful striped silk heels perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Silk Heels. Crafted from premium silk, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000000",
+    "styleType": "western",
+    "baseMrp": 4315,
+    "baseSellingPrice": 2330,
+    "baseDiscount": 46,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/673/800/1000",
+        "altText": "Striped Silk Heels",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/284/800/1000",
+        "altText": "Striped Silk Heels Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "42432f1958b23ec6d779fb3f",
+    "name": "Winter Silk Dresses",
+    "slug": "winter-silk-dresses-47",
+    "shortDescription": "Beautiful winter silk dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Silk Dresses. Crafted from premium silk, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 3499,
+    "baseSellingPrice": 1924,
+    "baseDiscount": 45,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/624/800/1000",
+        "altText": "Winter Silk Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/408/800/1000",
+        "altText": "Winter Silk Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "f5e28d630c86e20d7ed008f3",
+    "name": "Oversized Denim Scarves",
+    "slug": "oversized-denim-scarves-48",
+    "shortDescription": "Beautiful oversized denim scarves perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Denim Scarves. Crafted from premium denim, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000002",
+    "styleType": "western",
+    "baseMrp": 2602,
+    "baseSellingPrice": 1040,
+    "baseDiscount": 60,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/67/800/1000",
+        "altText": "Oversized Denim Scarves",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/928/800/1000",
+        "altText": "Oversized Denim Scarves Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "9457d22d70f9de566a6f810a",
+    "name": "Floral Denim Sarees",
+    "slug": "floral-denim-sarees-49",
+    "shortDescription": "Beautiful floral denim sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Denim Sarees. Crafted from premium denim, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 3495,
+    "baseSellingPrice": 2481,
+    "baseDiscount": 29,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/582/800/1000",
+        "altText": "Floral Denim Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/134/800/1000",
+        "altText": "Floral Denim Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "43e42b6980ed3bc3133f0cb4",
+    "name": "Elegant Denim Jeans",
+    "slug": "elegant-denim-jeans-50",
+    "shortDescription": "Beautiful elegant denim jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Denim Jeans. Crafted from premium denim, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 1808,
+    "baseSellingPrice": 1446,
+    "baseDiscount": 20,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/465/800/1000",
+        "altText": "Elegant Denim Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/469/800/1000",
+        "altText": "Elegant Denim Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "a0656f00e3a5d146d11f6ab5",
+    "name": "Floral Linen Tops",
+    "slug": "floral-linen-tops-51",
+    "shortDescription": "Beautiful floral linen tops perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Linen Tops. Crafted from premium linen, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000001",
+    "styleType": "western",
+    "baseMrp": 4165,
+    "baseSellingPrice": 2582,
+    "baseDiscount": 38,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/956/800/1000",
+        "altText": "Floral Linen Tops",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/602/800/1000",
+        "altText": "Floral Linen Tops Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fef9e7d1e3d1218a891626c3",
+    "name": "Casual Linen Scarves",
+    "slug": "casual-linen-scarves-52",
+    "shortDescription": "Beautiful casual linen scarves perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Casual Linen Scarves. Crafted from premium linen, it offers both style and comfort. Featuring a casual design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000002",
+    "styleType": "western",
+    "baseMrp": 2813,
+    "baseSellingPrice": 2447,
+    "baseDiscount": 13,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/769/800/1000",
+        "altText": "Casual Linen Scarves",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/735/800/1000",
+        "altText": "Casual Linen Scarves Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "3f80f693c9a28ef6c0101abf",
+    "name": "Winter Polyester Skirts",
+    "slug": "winter-polyester-skirts-53",
+    "shortDescription": "Beautiful winter polyester skirts perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Polyester Skirts. Crafted from premium polyester, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000004",
+    "styleType": "western",
+    "baseMrp": 4163,
+    "baseSellingPrice": 3496,
+    "baseDiscount": 16,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/209/800/1000",
+        "altText": "Winter Polyester Skirts",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/620/800/1000",
+        "altText": "Winter Polyester Skirts Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "cb326b119db0e0b6320fa0af",
+    "name": "Casual Linen Boots",
+    "slug": "casual-linen-boots-54",
+    "shortDescription": "Beautiful casual linen boots perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Casual Linen Boots. Crafted from premium linen, it offers both style and comfort. Featuring a casual design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000003",
+    "styleType": "western",
+    "baseMrp": 4995,
+    "baseSellingPrice": 3396,
+    "baseDiscount": 32,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/425/800/1000",
+        "altText": "Casual Linen Boots",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/669/800/1000",
+        "altText": "Casual Linen Boots Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "62668557430c0090973cc558",
+    "name": "Floral Denim Ethnic Sets",
+    "slug": "floral-denim-ethnic-sets-55",
+    "shortDescription": "Beautiful floral denim ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Denim Ethnic Sets. Crafted from premium denim, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 7896,
+    "baseSellingPrice": 4263,
+    "baseDiscount": 46,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/665/800/1000",
+        "altText": "Floral Denim Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/263/800/1000",
+        "altText": "Floral Denim Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "a88e0af49dec50d8c47cc29e",
+    "name": "Elegant Polyester Bags",
+    "slug": "elegant-polyester-bags-56",
+    "shortDescription": "Beautiful elegant polyester bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Polyester Bags. Crafted from premium polyester, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 3527,
+    "baseSellingPrice": 2398,
+    "baseDiscount": 32,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/548/800/1000",
+        "altText": "Elegant Polyester Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/246/800/1000",
+        "altText": "Elegant Polyester Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "80f64bc29ceaba26735916a6",
+    "name": "Slim Fit Denim Ethnic Sets",
+    "slug": "slim-fit-denim-ethnic-sets-57",
+    "shortDescription": "Beautiful slim fit denim ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Slim Fit Denim Ethnic Sets. Crafted from premium denim, it offers both style and comfort. Featuring a slim fit design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 6151,
+    "baseSellingPrice": 3383,
+    "baseDiscount": 45,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/426/800/1000",
+        "altText": "Slim Fit Denim Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/685/800/1000",
+        "altText": "Slim Fit Denim Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "0440884056c86b02ddd9c7cc",
+    "name": "Oversized Velvet Tops",
+    "slug": "oversized-velvet-tops-58",
+    "shortDescription": "Beautiful oversized velvet tops perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Velvet Tops. Crafted from premium velvet, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000001",
+    "styleType": "western",
+    "baseMrp": 6885,
+    "baseSellingPrice": 4750,
+    "baseDiscount": 31,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/916/800/1000",
+        "altText": "Oversized Velvet Tops",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/378/800/1000",
+        "altText": "Oversized Velvet Tops Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "c62dec202b3461026cf5e8ee",
+    "name": "Office Denim Sarees",
+    "slug": "office-denim-sarees-59",
+    "shortDescription": "Beautiful office denim sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Denim Sarees. Crafted from premium denim, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 7244,
+    "baseSellingPrice": 4056,
+    "baseDiscount": 44,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/920/800/1000",
+        "altText": "Office Denim Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/517/800/1000",
+        "altText": "Office Denim Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8d7349c06a62ad7f2f2caa46",
+    "name": "Office Silk Bags",
+    "slug": "office-silk-bags-60",
+    "shortDescription": "Beautiful office silk bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Silk Bags. Crafted from premium silk, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 1580,
+    "baseSellingPrice": 1216,
+    "baseDiscount": 23,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/926/800/1000",
+        "altText": "Office Silk Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/76/800/1000",
+        "altText": "Office Silk Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "e28c068cce953ebd906d6f76",
+    "name": "Floral Cotton Sarees",
+    "slug": "floral-cotton-sarees-61",
+    "shortDescription": "Beautiful floral cotton sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Cotton Sarees. Crafted from premium cotton, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000004",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 5710,
+    "baseSellingPrice": 4111,
+    "baseDiscount": 28,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/481/800/1000",
+        "altText": "Floral Cotton Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/152/800/1000",
+        "altText": "Floral Cotton Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "d0f7cf887c1d5fe7f53d8cd6",
+    "name": "Winter Denim Heels",
+    "slug": "winter-denim-heels-62",
+    "shortDescription": "Beautiful winter denim heels perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Denim Heels. Crafted from premium denim, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000000",
+    "styleType": "western",
+    "baseMrp": 6570,
+    "baseSellingPrice": 3744,
+    "baseDiscount": 43,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/865/800/1000",
+        "altText": "Winter Denim Heels",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/366/800/1000",
+        "altText": "Winter Denim Heels Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "0c28f1d565cb5f9bb954d39f",
+    "name": "Winter Cotton Jackets",
+    "slug": "winter-cotton-jackets-63",
+    "shortDescription": "Beautiful winter cotton jackets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Cotton Jackets. Crafted from premium cotton, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000003",
+    "styleType": "western",
+    "baseMrp": 2101,
+    "baseSellingPrice": 987,
+    "baseDiscount": 53,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/229/800/1000",
+        "altText": "Winter Cotton Jackets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/318/800/1000",
+        "altText": "Winter Cotton Jackets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "691a4e4795bc813a68df36b9",
+    "name": "Party Silk Sarees",
+    "slug": "party-silk-sarees-64",
+    "shortDescription": "Beautiful party silk sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Party Silk Sarees. Crafted from premium silk, it offers both style and comfort. Featuring a party design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 2075,
+    "baseSellingPrice": 1722,
+    "baseDiscount": 17,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/610/800/1000",
+        "altText": "Party Silk Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/174/800/1000",
+        "altText": "Party Silk Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fa7e1efdac9c8f97a4b0a696",
+    "name": "Floral Denim Scarves",
+    "slug": "floral-denim-scarves-65",
+    "shortDescription": "Beautiful floral denim scarves perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Denim Scarves. Crafted from premium denim, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000002",
+    "styleType": "western",
+    "baseMrp": 4734,
+    "baseSellingPrice": 4023,
+    "baseDiscount": 15,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/241/800/1000",
+        "altText": "Floral Denim Scarves",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/38/800/1000",
+        "altText": "Floral Denim Scarves Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "dabf741a1bfa74eb8c68555f",
+    "name": "Elegant Linen Ethnic Sets",
+    "slug": "elegant-linen-ethnic-sets-66",
+    "shortDescription": "Beautiful elegant linen ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Linen Ethnic Sets. Crafted from premium linen, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 5260,
+    "baseSellingPrice": 2156,
+    "baseDiscount": 59,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/551/800/1000",
+        "altText": "Elegant Linen Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/658/800/1000",
+        "altText": "Elegant Linen Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "896a51f57b78eb4e69212baf",
+    "name": "Summer Linen Lehengas",
+    "slug": "summer-linen-lehengas-67",
+    "shortDescription": "Beautiful summer linen lehengas perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Linen Lehengas. Crafted from premium linen, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000005",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000002",
+    "styleType": "indian",
+    "baseMrp": 6987,
+    "baseSellingPrice": 4192,
+    "baseDiscount": 40,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/548/800/1000",
+        "altText": "Summer Linen Lehengas",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/334/800/1000",
+        "altText": "Summer Linen Lehengas Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "a86c7a78b95cd7cf7f5bfe32",
+    "name": "Office Linen Heels",
+    "slug": "office-linen-heels-68",
+    "shortDescription": "Beautiful office linen heels perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Office Linen Heels. Crafted from premium linen, it offers both style and comfort. Featuring a office design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000006",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000000",
+    "styleType": "western",
+    "baseMrp": 7563,
+    "baseSellingPrice": 3857,
+    "baseDiscount": 49,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/956/800/1000",
+        "altText": "Office Linen Heels",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/140/800/1000",
+        "altText": "Office Linen Heels Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "f6b1edca5f2a1ca3b3fd9d48",
+    "name": "Floral Cotton Tops",
+    "slug": "floral-cotton-tops-69",
+    "shortDescription": "Beautiful floral cotton tops perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Cotton Tops. Crafted from premium cotton, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000001",
+    "styleType": "western",
+    "baseMrp": 7261,
+    "baseSellingPrice": 3340,
+    "baseDiscount": 54,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/674/800/1000",
+        "altText": "Floral Cotton Tops",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/253/800/1000",
+        "altText": "Floral Cotton Tops Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "7f45e0a537af32df6f559280",
+    "name": "Winter Silk Sneakers",
+    "slug": "winter-silk-sneakers-70",
+    "shortDescription": "Beautiful winter silk sneakers perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Winter Silk Sneakers. Crafted from premium silk, it offers both style and comfort. Featuring a winter design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000003",
+    "subcategoryId": "65a2200000000000000001",
+    "styleType": "western",
+    "baseMrp": 5547,
+    "baseSellingPrice": 2274,
+    "baseDiscount": 59,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/874/800/1000",
+        "altText": "Winter Silk Sneakers",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/1/800/1000",
+        "altText": "Winter Silk Sneakers Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "a7a0fec23f62a3a6687d5969",
+    "name": "Casual Denim Jewelry",
+    "slug": "casual-denim-jewelry-71",
+    "shortDescription": "Beautiful casual denim jewelry perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Casual Denim Jewelry. Crafted from premium denim, it offers both style and comfort. Featuring a casual design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000001",
+    "styleType": "western",
+    "baseMrp": 7623,
+    "baseSellingPrice": 5717,
+    "baseDiscount": 25,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/461/800/1000",
+        "altText": "Casual Denim Jewelry",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/96/800/1000",
+        "altText": "Casual Denim Jewelry Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "fa15a0368a80d7ea786810e8",
+    "name": "Elegant Denim Sarees",
+    "slug": "elegant-denim-sarees-72",
+    "shortDescription": "Beautiful elegant denim sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Elegant Denim Sarees. Crafted from premium denim, it offers both style and comfort. Featuring a elegant design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 3179,
+    "baseSellingPrice": 1589,
+    "baseDiscount": 50,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/454/800/1000",
+        "altText": "Elegant Denim Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/209/800/1000",
+        "altText": "Elegant Denim Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "297bbf88e1f33094e6c8b7c2",
+    "name": "Summer Velvet Dresses",
+    "slug": "summer-velvet-dresses-73",
+    "shortDescription": "Beautiful summer velvet dresses perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Summer Velvet Dresses. Crafted from premium velvet, it offers both style and comfort. Featuring a summer design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000000",
+    "styleType": "western",
+    "baseMrp": 7111,
+    "baseSellingPrice": 3128,
+    "baseDiscount": 56,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/896/800/1000",
+        "altText": "Summer Velvet Dresses",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/775/800/1000",
+        "altText": "Summer Velvet Dresses Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "d0a1f5efb288b3ab5b6b1092",
+    "name": "Striped Velvet Jeans",
+    "slug": "striped-velvet-jeans-74",
+    "shortDescription": "Beautiful striped velvet jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Striped Velvet Jeans. Crafted from premium velvet, it offers both style and comfort. Featuring a striped design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 1995,
+    "baseSellingPrice": 1077,
+    "baseDiscount": 46,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/945/800/1000",
+        "altText": "Striped Velvet Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/134/800/1000",
+        "altText": "Striped Velvet Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "19e685c30f5b1fe8bdc57b25",
+    "name": "Oversized Cotton Bags",
+    "slug": "oversized-cotton-bags-75",
+    "shortDescription": "Beautiful oversized cotton bags perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Oversized Cotton Bags. Crafted from premium cotton, it offers both style and comfort. Featuring a oversized design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000003",
+    "categoryId": "65a200000000000000000004",
+    "subcategoryId": "65a2300000000000000000",
+    "styleType": "western",
+    "baseMrp": 1988,
+    "baseSellingPrice": 1431,
+    "baseDiscount": 28,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/959/800/1000",
+        "altText": "Oversized Cotton Bags",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/777/800/1000",
+        "altText": "Oversized Cotton Bags Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65245059529a03900c0918aa",
+    "name": "Party Velvet Jeans",
+    "slug": "party-velvet-jeans-76",
+    "shortDescription": "Beautiful party velvet jeans perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Party Velvet Jeans. Crafted from premium velvet, it offers both style and comfort. Featuring a party design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000008",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000002",
+    "styleType": "western",
+    "baseMrp": 4755,
+    "baseSellingPrice": 2425,
+    "baseDiscount": 49,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/91/800/1000",
+        "altText": "Party Velvet Jeans",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/719/800/1000",
+        "altText": "Party Velvet Jeans Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "d4372dcbf128525306bcbe9f",
+    "name": "Slim Fit Polyester Ethnic Sets",
+    "slug": "slim-fit-polyester-ethnic-sets-77",
+    "shortDescription": "Beautiful slim fit polyester ethnic sets perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Slim Fit Polyester Ethnic Sets. Crafted from premium polyester, it offers both style and comfort. Featuring a slim fit design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000007",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000003",
+    "styleType": "indian",
+    "baseMrp": 5389,
+    "baseSellingPrice": 4041,
+    "baseDiscount": 25,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/369/800/1000",
+        "altText": "Slim Fit Polyester Ethnic Sets",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/12/800/1000",
+        "altText": "Slim Fit Polyester Ethnic Sets Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "8cc4063cbe64d9bca14618c5",
+    "name": "Floral Linen Tops",
+    "slug": "floral-linen-tops-78",
+    "shortDescription": "Beautiful floral linen tops perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Floral Linen Tops. Crafted from premium linen, it offers both style and comfort. Featuring a floral design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000002",
+    "categoryId": "65a200000000000000000001",
+    "subcategoryId": "65a2000000000000000001",
+    "styleType": "western",
+    "baseMrp": 5936,
+    "baseSellingPrice": 5104,
+    "baseDiscount": 14,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/369/800/1000",
+        "altText": "Floral Linen Tops",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/677/800/1000",
+        "altText": "Floral Linen Tops Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "2c78843d4b89197560b82b52",
+    "name": "Slim Fit Polyester Sarees",
+    "slug": "slim-fit-polyester-sarees-79",
+    "shortDescription": "Beautiful slim fit polyester sarees perfect for any occasion.",
+    "longDescription": "Elevate your wardrobe with this stunning Slim Fit Polyester Sarees. Crafted from premium polyester, it offers both style and comfort. Featuring a slim fit design, this piece is a must-have for the fashion-forward woman.",
+    "brandId": "65a100000000000000000001",
+    "categoryId": "65a200000000000000000002",
+    "subcategoryId": "65a2100000000000000001",
+    "styleType": "indian",
+    "baseMrp": 2984,
+    "baseSellingPrice": 2297,
+    "baseDiscount": 23,
+    "isCodAvailable": true,
+    "isReturnable": true,
+    "returnDays": 7,
+    "images": [
+      {
+        "url": "https://picsum.photos/seed/559/800/1000",
+        "altText": "Slim Fit Polyester Sarees",
+        "isPrimary": true,
+        "displayOrder": 1
+      },
+      {
+        "url": "https://picsum.photos/seed/411/800/1000",
+        "altText": "Slim Fit Polyester Sarees Back",
+        "isPrimary": false,
+        "displayOrder": 2
+      }
+    ],
+    "status": "active",
+    "attributes": [
+      {
+        "attributeId": "65a300000000000000000001",
+        "attributeName": "Color",
+        "valueId": "65a400000000000000000000",
+        "value": "Multicolor"
+      }
+    ],
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "65a300000000000000000001",
+    "name": "Color",
+    "slug": "color",
+    "type": "single",
+    "isFilterable": true,
+    "displayOrder": 1,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  },
+  {
+    "_id": "65a300000000000000000002",
+    "name": "Size",
+    "slug": "size",
+    "type": "single",
+    "isFilterable": true,
+    "displayOrder": 2,
+    "createdAt": "2026-01-23T17:45:37.508Z",
+    "updatedAt": "2026-01-23T17:45:37.508Z"
+  }
+]

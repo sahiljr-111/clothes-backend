@@ -8,6 +8,7 @@ const {
     deleteProduct,
     getAllProducts,
     getProductById,
+    getProductBySlug,
     searchProducts
 } = require('../controllers/product.controller');
 
@@ -16,6 +17,7 @@ router.put('/:id', auth, admin, updateProduct);
 router.delete('/:id', auth, admin, deleteProduct);
 router.get('/search', searchProducts);
 router.get('/', getAllProducts);
+router.get('/slug/:slug', getProductBySlug);
 router.get('/:id', getProductById);
 
 module.exports = router;
